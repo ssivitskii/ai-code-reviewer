@@ -1,4 +1,7 @@
-# AI Code Reviewer
+<p><picture>
+  <source media="(max-width: 600px)" srcset="docs/cover-mobile.svg">
+  <img src="docs/cover.svg" width="100%" alt="AI Code Reviewer: an LLM reads the diff and points at the line. The bundled example file, one dot per character, with four risky lines marked.">
+</picture></p>
 
 **LLM-assisted code review with a CLI, FastAPI service and Streamlit interface.**
 
