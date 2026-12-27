@@ -10,7 +10,7 @@ readme = "README.md"
 license = "MIT"
 requires-python = ">=3.9"
 authors = [
-    { name = "Stepan Sivitsky", email = "stepan.sivitsky@yandex.ru" }
+    { name = "Stepan Sivitsky", email = "ssivitskii@outlook.com" }
 ]
 keywords = [
     "code-review",
